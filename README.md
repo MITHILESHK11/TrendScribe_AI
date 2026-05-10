@@ -88,5 +88,5 @@ npm run dev
 ```
 The Workspace will be available at `http://localhost:3000`.
 
-## 🤝 Built For
-**Srijan 2026 Hackathon** - Redefining what AI agents can build for the internet ecosystem.
+## 🛡️ License
+This project is for demonstration and research purposes.
